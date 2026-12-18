@@ -25,6 +25,7 @@ Both sit on the same core, so every consumer shares:
 - **iCloud + Claude Desktop**: [`mcp-calendars`](https://github.com/lucasheight/mcp-calendars) is a one-command install that handles iCloud, Nextcloud, Google, and more with a setup wizard
 - **Google Calendar + Claude**: Google ships an official MCP server at `https://calendarmcp.googleapis.com/mcp/v1` (Developer Preview), with OAuth handled for you
 - **iCloud-only**: [`icloud-calendar-mcp`](https://www.npmjs.com/package/@icloud-calendar-mcp/server) and [`mcp-icloud-calendar`](https://github.com/roygabriel/mcp-icloud-calendar) are both good single-purpose options
+- **Hosted, with nothing to run**: [AskMyCal](https://askmycal.com) is Kairos hosted for you. It puts your iCloud, Fastmail, Nextcloud or other CalDAV calendars in Claude on the web, desktop and mobile, and in Claude Code. It's also the way to use Kairos commercially, which this license doesn't cover
 
 Start with one of those. Come back here when you're running multiple models and need them sharing a backend.
 
